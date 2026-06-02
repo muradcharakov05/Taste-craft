@@ -1,0 +1,5 @@
+DB_NAME = 'ProjectX'
+DB_HOST = 'localhost'
+DB_USER = 'postgres'
+DB_PASSWORD = '33772'
+DB_PORT = '5432'
